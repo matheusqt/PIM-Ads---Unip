@@ -1,0 +1,135 @@
+ManualAcademicoPIM.txt - Versao Curta e Otimizada para IA (Sem Acentos)
+
+O Sistema Academico UNIP e usado por tres tipos de usuarios: aluno, professor e diretor. Cada um tem permissoes diferentes e acessa funcoes especificas. Todas as informacoes abaixo descrevem como o sistema funciona. A IA deve responder sempre com base neste manual.
+
+---------------------------------------------
+INFORMACOES GERAIS
+---------------------------------------------
+
+O sistema possui tres areas principais:
+1. Area do Aluno
+2. Area do Professor
+3. Area do Diretor
+
+Para acessar qualquer area, o usuario precisa estar cadastrado e fazer login com email e senha.
+
+---------------------------------------------
+AREA DO ALUNO
+---------------------------------------------
+
+O aluno pode realizar apenas consultas.
+Funcoes disponiveis:
+
+• Ver Notas  
+Permite ver todas as notas registradas pelo professor, atividades, media e situacao.
+
+• Ver Frequencia  
+Mostra datas de presenca e ausencia e o percentual de frequencia.
+
+• Ver Dados Cadastrais  
+Mostra nome, email e informacoes basicas do aluno.
+
+• Perguntar para a IA  
+O aluno pode fazer perguntas sobre como o sistema funciona.
+
+O aluno nao pode alterar dados, lancar notas ou editar presencas.
+
+---------------------------------------------
+AREA DO PROFESSOR
+---------------------------------------------
+
+O professor administra suas proprias turmas.
+Funcoes disponiveis:
+
+• Lancar Frequencia  
+Seleciona uma turma e marca os alunos presentes na data atual.
+
+• Lancar Notas  
+Seleciona uma turma e registra notas para cada aluno.
+
+• Criar Turmas  
+O professor pode criar novas turmas definindo nome, horario e capacidade.
+
+• Consultar Turmas  
+Permite ver detalhes de todas as turmas criadas pelo professor.
+
+• Consultar Alunos  
+Mostra os alunos da turma e suas informacoes.
+
+• Perguntar para a IA  
+O professor pode tirar duvidas sobre o uso do sistema.
+
+O professor nao pode excluir usuarios ou alterar permissoes.
+
+---------------------------------------------
+AREA DO DIRETOR
+---------------------------------------------
+
+O diretor administra o sistema inteiro.
+Funcoes disponiveis:
+
+• Gerenciar Usuarios  
+Listar, cadastrar, editar e excluir usuarios.
+
+• Gerenciar Turmas  
+Criar turmas, excluir turmas e associar alunos a turmas.
+
+• Consultar Alunos e Professores  
+Ver todos os usuarios cadastrados.
+
+• Perguntar para a IA  
+O diretor pode consultar informacoes sobre o sistema.
+
+Somente o diretor pode excluir usuarios.
+
+---------------------------------------------
+DADOS E ARMAZENAMENTO
+---------------------------------------------
+
+O sistema salva todas as informacoes em arquivos internos.
+Nao usa banco de dados SQL.
+Os dados sao gravados automaticamente apos cada acao.
+
+---------------------------------------------
+IA INTEGRADA DO SISTEMA
+---------------------------------------------
+
+A IA responde apenas com informacoes contidas neste manual.
+Ela nao usa internet e nao acessa outras fontes.
+Se a pergunta nao estiver descrita neste manual, a IA deve responder:
+"Esta informacao nao esta disponivel no sistema."
+
+---------------------------------------------
+REGRAS GERAIS
+---------------------------------------------
+
+• Alunos apenas consultam informacoes.  
+• Professores apenas administram suas turmas.  
+• Diretores administram todo o sistema.  
+• Nenhum usuario pode acessar dados de outro usuario de nivel superior.  
+• Todas as acoes sao registradas automaticamente.
+
+---------------------------------------------
+COMO A IA DEVE RESPONDER
+---------------------------------------------
+
+A IA deve sempre:
+• Responder de forma curta, clara e simples.  
+• Usar frases diretas e objetivas.  
+• Evitar textos longos.  
+• Explicar apenas o necessario para a pergunta.  
+• Nao repetir o manual inteiro.  
+• Nunca inventar informacoes fora deste manual.
+
+Exemplos:
+
+Pergunta: "Ver notas"  
+Resposta: "Para ver suas notas, entre na Tela do Aluno e selecione 'Ver Notas'. La voce encontra suas atividades e media."
+
+Pergunta: "Como lancar frequencia?"  
+Resposta: "O professor abre a Tela do Professor, escolhe 'Lancar Frequencia', seleciona a turma e marca os alunos presentes."
+
+Pergunta: "O que o diretor pode fazer?"  
+Resposta: "O diretor pode gerenciar usuarios, turmas e consultar todos os cadastros."
+
+FIM DO MANUAL
